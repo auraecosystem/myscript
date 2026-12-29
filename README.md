@@ -12,13 +12,16 @@ The iink SDK is a Swift Package Manager dependency of the examples, retrieved fr
 
 ### Installation
 
-1. Clone the examples repository `git clone https://github.com/MyScript/interactive-ink-examples-ios.git`
+1. Clone the examples repository
+```bash
+git clone https://github.com/myscript/interactive-ink-examples-ios
+cd interactive-ink-examples-ios/Examples
+```
+3. Claim a certificate to receive the free license to start develop your application by following the first steps of [Getting Started](https://developer.myscript.com/#getting-started)
 
-2. Claim a certificate to receive the free license to start develop your application by following the first steps of [Getting Started](https://developer.myscript.com/#getting-started)
+4. Copy this certificate to `Examples/GetStarted/GetStarted/MyScriptCertificate/MyCertificate.c` and `Examples/Demo/Demo/MyScriptCertificate/MyCertificate.c`
 
-3. Copy this certificate to `Examples/GetStarted/GetStarted/MyScriptCertificate/MyCertificate.c` and `Examples/Demo/Demo/MyScriptCertificate/MyCertificate.c`
-
-4. In Xcode, sign the applications in Settings Signing & Capabilities tab
+5. In Xcode, sign the applications in Settings Signing & Capabilities tab
 
 ## A word about the architecture
 
